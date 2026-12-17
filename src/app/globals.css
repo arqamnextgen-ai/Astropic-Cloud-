@@ -1,0 +1,81 @@
+@import url('https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Tenor+Sans&family=JetBrains+Mono:wght@300;400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --canvas: #fbfbf9;
+  --navy: #0f172a;
+  --hairline: rgba(15, 23, 42, 0.07);
+  --crimson: #8b0000;
+  --azure: #0284c7;
+}
+
+body {
+  background-color: #fbfbf9;
+  color: #0f172a;
+  font-family: 'Tenor Sans', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.font-editorial-headline {
+  font-family: 'Bodoni Moda', 'Didot', 'Georgia', serif;
+  letter-spacing: -0.02em;
+}
+
+.font-editorial-body {
+  font-family: 'Tenor Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+  letter-spacing: -0.01em;
+}
+
+.font-code {
+  font-family: 'JetBrains Mono', 'SF Mono', monospace;
+}
+
+/* Subtle editorial radial diffusion backdrop */
+.hero-diffusion-bg {
+  background: radial-gradient(
+    circle at 50% 35%,
+    rgba(139, 0, 0, 0.065) 0%,
+    rgba(2, 132, 199, 0.045) 45%,
+    transparent 75%
+  );
+}
+
+/* Silk hairlines */
+.hairline-b {
+  border-bottom: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.hairline-t {
+  border-top: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+.hairline-all {
+  border: 1px solid rgba(15, 23, 42, 0.07);
+}
+
+/* Glassmorphic header */
+.header-glass {
+  background-color: rgba(251, 251, 249, 0.94);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+/* Custom scrollbars */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #fbfbf9;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(15, 23, 42, 0.15);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(15, 23, 42, 0.25);
+}
